@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <title>Mera Resume</title>
+</head>
+<body>
+
+    <center>
+        <h1>RESUME</h1>
+        <p><b>Mobile:</b> +91-9999888222 | <b>Email:</b> BhupendraJogi@google.com</p>
+        <p><b>Address:</b>Bharat</p>
+    </center>
+
+    <hr size="3" noshade>
+
+    <h3>CAREER OBJECTIVE</h3>
+    <p>ETo secure an entry-level position in the IT industry where I can utilize my knowledge of programming, web development, and computer applications to contribute effectively to organizational goals. I aim to enhance my technical skills, gain practical experience, and grow professionally by working in a challenging and learning-oriented environment. I am eager to contribute with dedication, creativity, and a strong willingness to learn while building a successful career in the field of technology.</p>
+
+    <hr>
+
+    <h3>EDUCATION</h3>
+    <table border="1" cellpadding="10" cellspacing="0" width="100%">
+        <thead>
+            <tr bgcolor="#dddddd">
+                <th>Course</th>
+                <th>Board/University</th>
+                <th>Year</th>
+                <th>Percentage/CGPA</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>BCA (Sem 5)</td>
+                <td>Jharkhand University</td>
+                <td>2025-2026</td>
+                <td>10.00 CGPA</td>
+            </tr>
+            <tr>
+                <td>12th (Intermediate)</td>
+                <td>State Board </td>
+                <td>2023</td>
+                <td>100%</td>
+            </tr>
+            <tr>
+                <td>10th (High School)</td>
+                <td>State Board</td>
+                <td>2021</td>
+                <td>100%</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <hr>
+
+    <h3>TECHNICAL SKILLS</h3>
+    <ul>
+        <li><b>Languages:</b> HTML, CSS, JavaScript (Basic), python(basic), java (basic) littlebit DSA... kuch zheez hide honi chaiye..</li>
+        <li><b>Operating Systems:</b> Windows, Linux</li>
+        <li><b>Tools:</b> VS Code, Git, Emmet</li>
+    </ul>
+
+    <hr>
+
+    <h3>PROJECTS</h3>
+    <ol>
+        <li>
+            <b>Cursor.com Clone:</b> HTML aur CSS ka use karke ek landing page banaya.
+        </li>
+        <li>
+            <b>Mintlify Clone:</b> Documentation page ka clone taiyar kiya.
+        </li>
+    </ol>
+
+    <hr>
+
+    <h3>PERSONAL DETAILS</h3>
+    <p><b>Father's Name:</b> Shri XXXXXXXX</p>
+    <p><b>Languages Known:</b> Hindi, Bhojpuri, English, Marathi, panjabi, little bit gujarati..</p>
+    <p><b>Hobbies:</b> Coding, IG scrolling, BGMI, No Chori..😊</p>
+
+    <hr>
+
+    <p><i>Main certify karta hoon ki upar di gayi jaankari puri tarah sahi hai.(yesa tumhe lag raha hoga)</i></p>
+    
+    <p><b>Date:</b> 31 February 9999</p>
+    <p><b>Place:</b>Me nhi bataunga </p>
+
+</body>
+</html>
